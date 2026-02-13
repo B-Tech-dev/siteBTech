@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Btech — Desenvolvimento Web & Mobile</title>
+    <meta name="description"
+        content="Btech: desenvolvimento web e mobile, sites institucionais, landing pages e sistemas sob medida." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <a class="brand" href="#inicio" aria-label="Btech - Início">
+                    <img class="brand-logo" src="assets/logo azul.png" alt="Btech" />
+                </a>
+
+
+                <div class="menu" id="menu">
+                    <a href="#servicos">Serviços</a>
+                    <a href="#projetos">Projetos</a>
+                    <a href="#processo">Processo</a>
+                    <a href="#sobre">Sobre</a>
+                    <a href="#contato">Contato</a>
+                </div>
+
+                <div class="nav-actions">
+                    <button class="btn btn-ghost hamburger" id="hamburger" aria-label="Abrir menu">
+                        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+                    </button>
+                    <button class="btn btn-ghost" id="btnOpenModal">Falar com a Btech</button>
+                    <a class="btn btn-primary" href="#contato">Solicitar orçamento</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <main id="inicio" class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div>
+                    <div class="badge">
+                        <span class="dot" aria-hidden="true"></span>
+                        Desenvolvimento Web & Mobile • Sites • Sistemas • Apps • Landing Pages
+                    </div>
+
+                    <h1 class="h1">Soluções digitais sob medida para acelerar seu negócio.</h1>
+                    <p class="lead">
+                        A Btech cria sites institucionais, landing pages, sistemas web e aplicativos com foco em
+                        performance, qualidade e experiência do usuário — do MVP ao produto escalável.
+                    </p>
+
+                    <div class="hero-ctas">
+                        <a class="btn btn-primary" href="#contato">Solicitar orçamento</a>
+                        <a class="btn btn-ghost" href="#projetos">Ver projetos</a>
+                    </div>
+
+                    <div class="mini" aria-label="Diferenciais rápidos">
+                        <span><span class="dot" aria-hidden="true"></span> Entrega ágil</span>
+                        <span><span class="dot" aria-hidden="true"></span> Código escalável</span>
+                        <span><span class="dot" aria-hidden="true"></span> Comunicação clara</span>
+                    </div>
+                </div>
+
+                <aside class="hero-card hero-card--logo">
+                    <div class="hero-logo-wrap">
+                        <img src="assets/Ativo 4.png" alt="Btech" class="hero-logo" />
+                    </div>
+
+                    <div class="hero-logo-glow"></div>
+                </aside>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Problema -> Solução (moderno) -->
+    <section id="valor" class="section-soft">
+        <div class="container">
+            <div class="section-head">
+                <h2 class="section-title">Do problema ao produto</h2>
+                <p class="section-sub">
+                    A gente transforma demanda em produto com entregas rápidas, base técnica sólida e clareza no
+                    processo.
+                </p>
+            </div>
+
+            <div class="value-grid">
+                <article class="value-card value-card--pain">
+                    <div class="value-card__top">
+                        <span class="value-icon" aria-hidden="true">✕</span>
+                        <h3>O que costuma travar</h3>
+                    </div>
+
+                    <div class="chip-wrap">
+                        <span class="chip chip--danger">Presença digital fraca</span>
+                        <span class="chip chip--danger">Processos manuais</span>
+                        <span class="chip chip--danger">Sistemas lentos</span>
+                        <span class="chip chip--danger">App que não escala</span>
+                    </div>
+
+                    <div class="value-impact">
+                        <span class="value-impact__label">Impacto</span>
+                        <p>
+                            Perda de tempo, retrabalho e dificuldade para escalar o negócio.
+                        </p>
+                    </div>
+
+                </article>
+
+                <article class="value-card value-card--gain">
+                    <div class="value-card__content">
+
+                        <div class="value-card__top">
+                            <span class="value-icon value-icon--ok" aria-hidden="true">✓</span>
+                            <h3>O que entregamos</h3>
+                        </div>
+
+                        <div class="chip-wrap">
+                            <span class="chip chip--ok">Entrega ágil (sprints)</span>
+                            <span class="chip chip--ok">Arquitetura bem definida</span>
+                            <span class="chip chip--ok">UX/UI pensado pra uso real</span>
+                            <span class="chip chip--ok">Evolução contínua</span>
+                        </div>
+
+                    </div>
+
+                    <div class="value-cta">
+                        <a class="btn btn-primary" href="#contato">Quero tirar do papel</a>
+                        <a class="btn btn-ghost" href="#processo">Ver como trabalhamos</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços (cards modernos) -->
+    <section id="servicos">
+        <div class="container">
+            <div class="section-head">
+                <h2 class="section-title">Serviços</h2>
+                <p class="section-sub">
+                    Soluções sob medida para cada fase do seu negócio — do site institucional ao sistema e ao app.
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <article class="service-card">
+                    <div class="service-card__icon" aria-hidden="true">
+                        <!-- ícone simples em SVG (leve e moderno) -->
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <path d="M4 6.5h16M7 10h10M9 14h6M6 18h12" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" />
+                        </svg>
+                    </div>
+
+                    <h3>Desenvolvimento Web</h3>
+                    <p>
+                        Sistemas, dashboards, portais e SaaS com performance, segurança e escalabilidade.
+                    </p>
+
+                    <ul class="mini-list">
+                        <li>MVPs e produtos escaláveis</li>
+                        <li>Integrações e automações</li>
+                        <li>Performance e boas práticas</li>
+                    </ul>
+
+                    <a class="link" href="#contato">Quero um app →</a>
+
+                </article>
+
+                <article class="service-card">
+                    <div class="service-card__icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <path d="M9 3h6M8 6h8M7 7.5v13A1.5 1.5 0 0 0 8.5 22h7A1.5 1.5 0 0 0 17 20.5v-13"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                            <path d="M10.5 18h3" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                        </svg>
+                    </div>
+
+                    <h3>Desenvolvimento Mobile</h3>
+                    <p>
+                        Apps para iOS/Android com foco em experiência, estabilidade e evolução contínua.
+                    </p>
+
+                    <ul class="mini-list">
+                        <li>Validação rápida de ideia</li>
+                        <li>Funcionalidades essenciais primeiro</li>
+                        <li>Base preparada pra crescer</li>
+                    </ul>
+
+                    <a class="link" href="#contato">Quero um app →</a>
+                </article>
+
+                <article class="service-card service-card--highlight">
+                    <div class="service-card__badge">Mais pedido</div>
+
+                    <div class="service-card__icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <path d="M4 19V5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v14" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" />
+                            <path d="M7 7h10M7 11h6M7 15h8" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" />
+                        </svg>
+                    </div>
+
+                    <h3>Sites & Landing Pages</h3>
+                    <p>
+                        Páginas modernas e rápidas, orientadas a conversão e com boa experiência no mobile.
+                    </p>
+
+                    <ul class="mini-list">
+                        <li>Copy + estrutura de conversão</li>
+                        <li>SEO técnico e performance</li>
+                        <li>Layout premium e responsivo</li>
+                    </ul>
+
+                    <a class="link" href="#contato">Quero vender mais →</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="projetos" class="projects">
+        <div class="container">
+            <div class="section-head">
+                <h2 class="section-title">Projetos</h2>
+                <p class="section-sub">
+                    Alguns trabalhos e entregas. Clique para ver detalhes.
+                </p>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Card 1 -->
+                <button class="project-card" type="button" data-title="Landing IPG"
+                    data-desc="Landing page focada em conversão, com estrutura clara, CTAs bem distribuídos e performance otimizada para captar leads."
+                    data-images="assets/ipg1.png|assets/ipg2.png|assets/ipg3.png|assets/ipg4.png"
+                    data-cta="#contato" aria-label="Abrir detalhes do projeto Landing IPG">
+                    <div class="project-thumb">
+                        <img src="assets/ipg1.png" alt="Preview da Landing IPG" loading="lazy" />
+                        <span class="project-chip">Landing</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>Landing IPG</h3>
+                        <p>Estrutura de conversão, CTA forte e carregamento rápido.</p>
+                        <span class="project-link">Ver detalhes <span aria-hidden="true">→</span></span>
+                    </div>
+                </button>
+
+                <!-- Card 2 -->
+                <button class="project-card" type="button" data-title="Landing Hamburgueria"
+                    data-desc="Landing page para negócio local com foco em pedidos e contato rápido (WhatsApp), destacando cardápio, diferenciais e localização."
+                    data-images="assets/burguer1.png|assets/burguer2.png|assets/burguer3.png|assets/burguer4.png|assets/burguer5.png" data-cta="#contato"
+                    aria-label="Abrir detalhes do projeto Landing Hamburgueria">
+                    <div class="project-thumb">
+                        <img src="assets/burguer.png" alt="Preview da Landing Hamburgueria" loading="lazy" />
+                        <span class="project-chip">Landing</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>Landing Hamburgueria</h3>
+                        <p>Direta pro pedido: cardápio, prova social e WhatsApp em destaque.</p>
+                        <span class="project-link">Ver detalhes <span aria-hidden="true">→</span></span>
+                    </div>
+                </button>
+
+                <!-- Card 3 -->
+                <button class="project-card project-card--highlight" type="button" data-title="Landing Page Glayce"
+                    data-desc="Landing page institucional/profissional com visual moderno, credibilidade e seções objetivas para apresentar serviços e gerar contato."
+                    data-images="assets/gleyce1.png|assets/gleyce2.png|assets/gleyce3.png|assets/gleyce4.png|assets/gleyce5.png" data-cta="#contato"
+                    aria-label="Abrir detalhes do projeto Landing Page Glayce">
+                    <div class="project-thumb">
+                        <img src="assets/gleyce1.png" alt="Preview da Landing Page Glayce" loading="lazy" />
+                        <span class="project-chip">Landing</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>Landing Page Gleyce</h3>
+                        <p>Apresentação profissional com foco em confiança e contato.</p>
+                        <span class="project-link">Ver detalhes <span aria-hidden="true">→</span></span>
+                    </div>
+                </button>
+            </div>
+
+    </section>
+
+    <!-- Processo -->
+    <section id="processo">
+        <div class="container">
+            <h2 class="section-title">Processo de trabalho</h2>
+            <p class="section-sub">
+                Clareza de etapas reduz insegurança e aumenta conversão. Este fluxo é simples de entender e vender.
+            </p>
+
+            <div class="grid grid-2 steps">
+                <div class="card step">
+                    <h3>Imersão e diagnóstico</h3>
+                    <p>Entendemos o objetivo, público, restrições e o que é “sucesso” no seu projeto.</p>
+                </div>
+                <div class="card step">
+                    <h3>Planejamento técnico</h3>
+                    <p>Definimos escopo, arquitetura, stack e roadmap (com prioridades).</p>
+                </div>
+                <div class="card step">
+                    <h3>Construção em sprints</h3>
+                    <p>Entregas frequentes, validação rápida e evolução contínua do produto.</p>
+                </div>
+                <div class="card step">
+                    <h3>Testes e deploy</h3>
+                    <p>Qualidade, performance e segurança antes de colocar em produção.</p>
+                </div>
+            </div>
+
+            <div style="margin-top: 16px" class="cta-band">
+                <div>
+                    <h3>Quer uma avaliação rápida do seu projeto?</h3>
+                    <p>Você descreve a ideia e a gente retorna com caminho técnico + estimativa inicial.</p>
+                </div>
+                <div style="display:flex; gap:10px; flex-wrap:wrap; justify-content:flex-end;">
+                    <button class="btn btn-ghost" id="btnOpenModal2">Agendar conversa</button>
+                    <a class="btn btn-primary" href="#contato">Solicitar orçamento</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre -->
+    <section id="sobre" class="about section-soft">
+        <div class="container">
+            <div class="about-grid">
+                <!-- Coluna esquerda: texto -->
+                <div class="about-copy">
+                    <h2 class="section-title">Sobre a Btech</h2>
+
+                    <p class="about-lead">
+                        Somos uma startup de tecnologia focada em desenvolvimento web e mobile.
+                        Criamos sites, sistemas e aplicativos sob medida com entrega ágil e base técnica sólida.
+                    </p>
+
+                    <p class="about-text">
+                        Mais do que “colocar no ar”, construímos soluções bem estruturadas para facilitar manutenção,
+                        evolução e crescimento. Trabalhamos em sprints com entregas frequentes e alinhamento constante
+                        via WhatsApp ou reuniões estratégicas.
+                    </p>
+
+                    <div class="about-highlights">
+                        <div class="highlight">
+                            <span class="highlight__icon" aria-hidden="true">⚡</span>
+                            <div>
+                                <strong>Entrega ágil</strong>
+                                <p>Sprints, validação rápida e evolução contínua.</p>
+                            </div>
+                        </div>
+
+                        <div class="highlight">
+                            <span class="highlight__icon" aria-hidden="true">🏗️</span>
+                            <div>
+                                <strong>Arquitetura de qualidade</strong>
+                                <p>Base sólida para crescer sem retrabalho.</p>
+                            </div>
+                        </div>
+
+                        <div class="highlight">
+                            <span class="highlight__icon" aria-hidden="true">💬</span>
+                            <div>
+                                <strong>Comunicação clara</strong>
+                                <p>WhatsApp e checkpoints para manter tudo alinhado.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Coluna direita: cards -->
+                <div class="about-cards">
+                    <article class="about-card about-card--mission">
+                        <div class="about-card__top">
+                            <span class="about-card__icon" aria-hidden="true">🎯</span>
+                            <h3>Missão</h3>
+                        </div>
+                        <p>
+                            Transformar ideias em produtos digitais escaláveis, com qualidade técnica e foco em
+                            resultado.
+                        </p>
+                    </article>
+
+                    <article class="about-card">
+                        <div class="about-card__top">
+                            <span class="about-card__icon" aria-hidden="true">✨</span>
+                            <h3>Valores</h3>
+                        </div>
+
+                        <ul class="values-list values-list--check">
+                            <li>Agilidade com responsabilidade</li>
+                            <li>Qualidade acima de atalhos</li>
+                            <li>Comunicação clara e objetiva</li>
+                            <li>Compromisso com evolução contínua</li>
+                        </ul>
+                    </article>
+
+                    <div class="about-cta">
+                        <a class="btn btn-primary" href="#contato">Falar com a Btech</a>
+                        <a class="btn btn-ghost" href="#projetos">Ver projetos</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <!-- Contato (moderno) -->
+    <section id="contato" class="contact section-soft">
+        <div class="container">
+            <div class="section-head">
+                <h2 class="section-title">Contato</h2>
+                <p class="section-sub">
+                    Conte rapidamente o que você precisa. Respondemos com um caminho e uma estimativa inicial.
+                </p>
+            </div>
+
+            <div class="contact-grid contact-grid--modern">
+                <!-- Card esquerdo -->
+                <aside class="contact-card">
+                    <div class="contact-card__top">
+                        <div class="contact-badge">
+                            <span class="dot" aria-hidden="true"></span>
+                            Resposta rápida
+                        </div>
+                        <h3>Atalhos</h3>
+                        <p class="contact-muted">
+                            Quer ir direto? Use um canal e a gente te responde com agilidade.
+                        </p>
+                    </div>
+
+                    <ul class="contact-checks">
+                        <li>Projeto claro e com etapas</li>
+                        <li>Web, mobile e landing pages</li>
+                        <li>Entrega em sprints</li>
+                    </ul>
+
+                    <div class="contact-actions">
+                        <a class="btn btn-primary contact-whats" href="https://wa.me/5500000000000" target="_blank"
+                            rel="noreferrer">
+                            Chamar no WhatsApp
+                            <span aria-hidden="true">→</span>
+                        </a>
+
+                        <div class="contact-links">
+                            <a class="contact-link" href="mailto:btech.inovacoes@gmail.com">
+                                <span class="contact-link__icon" aria-hidden="true">✉</span>
+                                btech.inovacoes@gmail.com
+                            </a>
+
+                            <a class="contact-link" href="#" target="_blank" rel="noreferrer">
+                                <span class="contact-link__icon" aria-hidden="true">in</span>
+                                /company/btech
+                            </a>
+                        </div>
+                    </div>
+                </aside>
+
+                <!-- Form -->
+                <div class="contact-form card">
+                    <h3 class="contact-form__title">Fale sobre seu projeto</h3>
+                    <p class="contact-form__sub">
+                        Selecione o tipo e descreva o essencial: objetivo, prazo e referências.
+                    </p>
+
+                    <!-- chips rápidos -->
+                    <div class="quick-choices" role="group" aria-label="Tipos de projeto">
+                        <button type="button" class="qchip" data-value="Landing page">Landing page</button>
+                        <button type="button" class="qchip" data-value="Site institucional">Site</button>
+                        <button type="button" class="qchip" data-value="Sistema web">Sistema</button>
+                        <button type="button" class="qchip" data-value="App mobile">App</button>
+                    </div>
+
+                    <form id="leadForm" class="form-modern">
+                        <div class="grid grid-2">
+                            <div class="field">
+                                <label for="nome">Nome</label>
+                                <input id="nome" name="nome" autocomplete="name" placeholder="Seu nome" required />
+                            </div>
+
+                            <div class="field">
+                                <label for="email">Email</label>
+                                <input id="email" name="email" type="email" autocomplete="email"
+                                    placeholder="voce@empresa.com" required />
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="tipo">O que você precisa?</label>
+                            <input id="tipo" name="tipo" placeholder="Ex: landing page / sistema / app" required />
+                        </div>
+
+                        <div class="field">
+                            <label for="mensagem">Resumo do projeto</label>
+                            <textarea id="mensagem" name="mensagem"
+                                placeholder="Objetivo, prazo e referências (se tiver)."></textarea>
+                        </div>
+
+                        <div class="form-footer">
+                            <button class="btn btn-primary" type="submit">Enviar pedido</button>
+                            <p id="formMsg" class="notice" style="margin: 0;"></p>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-row">
+                <div class="brand" aria-label="Btech">
+                    <a class="brand" href="#inicio" aria-label="Btech - Início">
+                        <img class="brand-logo" src="assets/logo azul.png" alt="Btech" />
+                    </a>
+                </div>
+                <div class="footer-links">
+                    <a href="#servicos">Serviços</a>
+                    <a href="#projetos">Projetos</a>
+                    <a href="#processo">Processo</a>
+                    <a href="#contato">Contato</a>
+                </div>
+            </div>
+            <p class="notice" style="margin: 12px 0 0; opacity: 0.75;">
+                © <span id="year"></span> Btech. Todos os direitos reservados.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+    <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
+        <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <div class="modal-head">
+                <strong id="modalTitle">Falar com a Btech</strong>
+                <button class="icon-btn" id="btnCloseModal" aria-label="Fechar">✕</button>
+            </div>
+            <div class="modal-body">
+                <p class="notice" style="margin-top: 0;">
+                    Me diga rapidamente o que você precisa e um canal preferido de contato (WhatsApp ou email).
+                </p>
+
+                <form id="modalForm">
+                    <div class="grid grid-2">
+                        <div class="field">
+                            <label for="mNome">Nome</label>
+                            <input id="mNome" required placeholder="Seu nome" />
+                        </div>
+                        <div class="field">
+                            <label for="mContato">Contato</label>
+                            <input id="mContato" required placeholder="WhatsApp ou email" />
+                        </div>
+                    </div>
+                    <div class="field">
+                        <label for="mResumo">Resumo</label>
+                        <textarea id="mResumo" required
+                            placeholder="Ex: preciso de uma landing page para captar leads..."></textarea>
+                    </div>
+                    <button class="btn btn-primary" type="submit">Enviar</button>
+                    <p id="modalMsg" class="notice" style="margin-top: 10px;"></p>
+                </form>
+            </div>
+        </div>
+    </div>
+    <!-- Modal Projetos -->
+    <div class="pmodal-backdrop" id="projectModalBackdrop" aria-hidden="true">
+        <div class="pmodal" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle">
+            <div class="pmodal-head">
+                <button class="icon-btn" id="btnCloseProjectModal" aria-label="Fechar">✕</button>
+            </div>
+
+            <div class="pmodal-body">
+                <!-- Carousel -->
+                <div class="pcarousel" id="projectCarousel" aria-label="Galeria do projeto">
+                    <button class="pcarousel-btn prev" id="pcPrev" type="button" aria-label="Imagem anterior">‹</button>
+
+                    <div class="pcarousel-viewport">
+                        <img id="pcImage" src="" alt="" />
+                    </div>
+
+                    <button class="pcarousel-btn next" id="pcNext" type="button" aria-label="Próxima imagem">›</button>
+
+                    <div class="pcarousel-dots" id="pcDots" aria-label="Navegação da galeria"></div>
+                </div>
+
+                <div class="pmodal-content">
+                    <h3 class="pmodal-title" id="projectTitle"></h3>
+                    <p class="pmodal-desc" id="projectDesc"></p>
+
+                    <div class="pmodal-actions">
+                        <a class="btn btn-primary" id="projectCta" href="#contato">Quero algo parecido</a>
+                        <button class="btn btn-ghost" id="projectClose2" type="button">Fechar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
