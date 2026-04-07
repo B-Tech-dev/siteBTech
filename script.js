@@ -1,15 +1,9 @@
-/**
- * Btech Labs - Script Oficial v2.0
- * Organizado e Otimizado
- */
-
 const $ = (q) => document.querySelector(q);
 const $$ = (q) => Array.from(document.querySelectorAll(q));
 
 // 1. Inicialização Geral
 window.addEventListener('load', () => {
     $("#year").textContent = new Date().getFullYear();
-    // Garante que tudo comece fechado e com scroll livre
     document.body.style.overflow = "auto";
     if ($("#modalBackdrop")) $("#modalBackdrop").style.display = "none";
     if ($("#projectModalBackdrop")) $("#projectModalBackdrop").style.display = "none";
@@ -26,7 +20,6 @@ burger?.addEventListener("click", (e) => {
     menu.classList.toggle("open");
 });
 
-// Fecha ao clicar em links ou fora do menu
 document.addEventListener("click", (e) => {
     if (menu?.classList.contains("open") && !menu.contains(e.target)) {
         menu.classList.remove("open");
@@ -56,25 +49,22 @@ window.addEventListener("scroll", () => {
 // 4. LÓGICA DE MODAIS (CONTATO E PROJETOS)
 // ==========================================================================
 
-// Função Universal para Abrir
 function openModal(selector) {
     const el = document.querySelector(selector);
     if (el) {
-        // Usa setProperty para vencer o !important do CSS
         el.style.setProperty('display', 'flex', 'important');
         el.setAttribute("aria-hidden", "false");
-        document.body.style.overflow = "hidden"; // Trava o scroll
+        document.body.style.overflow = "hidden";
     }
 }
 
-// Função Única para Fechar TODOS os Modais
 function closeAllModals() {
     const backdrops = document.querySelectorAll('.modal-backdrop, .pmodal-backdrop');
     backdrops.forEach(b => {
         b.style.setProperty('display', 'none', 'important');
         b.setAttribute("aria-hidden", "true");
     });
-    document.body.style.overflow = "auto"; // Devolve o scroll
+    document.body.style.overflow = "auto";
 }
 
 // Listeners de abertura
