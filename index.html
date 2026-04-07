@@ -64,12 +64,6 @@
                         <a class="btn btn-primary" href="#contato">Solicitar orçamento</a>
                         <a class="btn btn-ghost" href="#projetos">Ver projetos</a>
                     </div>
-
-                    <div class="mini" aria-label="Diferenciais rápidos">
-                        <span><span class="dot" aria-hidden="true"></span> Entrega ágil</span>
-                        <span><span class="dot" aria-hidden="true"></span> Código escalável</span>
-                        <span><span class="dot" aria-hidden="true"></span> Comunicação clara</span>
-                    </div>
                 </div>
 
                 <aside class="hero-card hero-card--logo">
@@ -203,8 +197,6 @@
                 </article>
 
                 <article class="service-card service-card--highlight">
-                    <div class="service-card__badge">Mais pedido</div>
-
                     <div class="service-card__icon" aria-hidden="true">
                         <svg viewBox="0 0 24 24" fill="none">
                             <path d="M4 19V5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v14" stroke="currentColor" stroke-width="2"
@@ -244,8 +236,8 @@
                 <!-- Card 1 -->
                 <button class="project-card" type="button" data-title="Landing IPG"
                     data-desc="Landing page focada em conversão, com estrutura clara, CTAs bem distribuídos e performance otimizada para captar leads."
-                    data-images="assets/ipg1.png|assets/ipg2.png|assets/ipg3.png|assets/ipg4.png"
-                    data-cta="#contato" aria-label="Abrir detalhes do projeto Landing IPG">
+                    data-images="assets/ipg1.png|assets/ipg2.png|assets/ipg3.png|assets/ipg4.png" data-cta="#contato"
+                    aria-label="Abrir detalhes do projeto Landing IPG">
                     <div class="project-thumb">
                         <img src="assets/ipg1.png" alt="Preview da Landing IPG" loading="lazy" />
                         <span class="project-chip">Landing</span>
@@ -260,8 +252,8 @@
                 <!-- Card 2 -->
                 <button class="project-card" type="button" data-title="Landing Hamburgueria"
                     data-desc="Landing page para negócio local com foco em pedidos e contato rápido (WhatsApp), destacando cardápio, diferenciais e localização."
-                    data-images="assets/burguer1.png|assets/burguer2.png|assets/burguer3.png|assets/burguer4.png|assets/burguer5.png" data-cta="#contato"
-                    aria-label="Abrir detalhes do projeto Landing Hamburgueria">
+                    data-images="assets/burguer1.png|assets/burguer2.png|assets/burguer3.png|assets/burguer4.png|assets/burguer5.png"
+                    data-cta="#contato" aria-label="Abrir detalhes do projeto Landing Hamburgueria">
                     <div class="project-thumb">
                         <img src="assets/burguer.png" alt="Preview da Landing Hamburgueria" loading="lazy" />
                         <span class="project-chip">Landing</span>
@@ -276,8 +268,8 @@
                 <!-- Card 3 -->
                 <button class="project-card project-card--highlight" type="button" data-title="Landing Page Glayce"
                     data-desc="Landing page institucional/profissional com visual moderno, credibilidade e seções objetivas para apresentar serviços e gerar contato."
-                    data-images="assets/gleyce1.png|assets/gleyce2.png|assets/gleyce3.png|assets/gleyce4.png|assets/gleyce5.png" data-cta="#contato"
-                    aria-label="Abrir detalhes do projeto Landing Page Glayce">
+                    data-images="assets/gleyce1.png|assets/gleyce2.png|assets/gleyce3.png|assets/gleyce4.png|assets/gleyce5.png"
+                    data-cta="#contato" aria-label="Abrir detalhes do projeto Landing Page Glayce">
                     <div class="project-thumb">
                         <img src="assets/gleyce1.png" alt="Preview da Landing Page Glayce" loading="lazy" />
                         <span class="project-chip">Landing</span>
@@ -302,18 +294,22 @@
 
             <div class="grid grid-2 steps">
                 <div class="card step">
+                    <span class="step-number">01</span>
                     <h3>Imersão e diagnóstico</h3>
                     <p>Entendemos o objetivo, público, restrições e o que é “sucesso” no seu projeto.</p>
                 </div>
                 <div class="card step">
+                    <span class="step-number">02</span>
                     <h3>Planejamento técnico</h3>
                     <p>Definimos escopo, arquitetura, stack e roadmap (com prioridades).</p>
                 </div>
                 <div class="card step">
+                    <span class="step-number">03</span>
                     <h3>Construção em sprints</h3>
                     <p>Entregas frequentes, validação rápida e evolução contínua do produto.</p>
                 </div>
                 <div class="card step">
+                    <span class="step-number">04</span>
                     <h3>Testes e deploy</h3>
                     <p>Qualidade, performance e segurança antes de colocar em produção.</p>
                 </div>
@@ -378,17 +374,14 @@
                     </div>
                 </div>
 
-                <!-- Coluna direita: cards -->
                 <div class="about-cards">
                     <article class="about-card about-card--mission">
                         <div class="about-card__top">
                             <span class="about-card__icon" aria-hidden="true">🎯</span>
                             <h3>Missão</h3>
                         </div>
-                        <p>
-                            Transformar ideias em produtos digitais escaláveis, com qualidade técnica e foco em
-                            resultado.
-                        </p>
+                        <p>Transformar ideias em produtos digitais escaláveis, com qualidade técnica e foco em
+                            resultado.</p>
                     </article>
 
                     <article class="about-card">
@@ -396,8 +389,7 @@
                             <span class="about-card__icon" aria-hidden="true">✨</span>
                             <h3>Valores</h3>
                         </div>
-
-                        <ul class="values-list values-list--check">
+                        <ul class="values-list">
                             <li>Agilidade com responsabilidade</li>
                             <li>Qualidade acima de atalhos</li>
                             <li>Comunicação clara e objetiva</li>
@@ -405,17 +397,14 @@
                         </ul>
                     </article>
 
-                    <div class="about-cta">
-                        <a class="btn btn-primary" href="#contato">Falar com a Btech</a>
+                    <!-- <div class="about-cta">
+                        <button class="btn btn-primary" id="btnOpenModal3">Falar com a Btech</button>
                         <a class="btn btn-ghost" href="#projetos">Ver projetos</a>
-                    </div>
+                    </div> -->
                 </div>
             </div>
         </div>
     </section>
-
-    <!-- Contato -->
-    <!-- Contato (moderno) -->
     <section id="contato" class="contact section-soft">
         <div class="container">
             <div class="section-head">
@@ -426,54 +415,41 @@
             </div>
 
             <div class="contact-grid contact-grid--modern">
-                <!-- Card esquerdo -->
                 <aside class="contact-card">
                     <div class="contact-card__top">
-                        <div class="contact-badge">
-                            <span class="dot" aria-hidden="true"></span>
-                            Resposta rápida
-                        </div>
+                        <div class="contact-badge">Resposta rápida</div>
                         <h3>Atalhos</h3>
-                        <p class="contact-muted">
-                            Quer ir direto? Use um canal e a gente te responde com agilidade.
-                        </p>
+                        <p class="contact-muted">Quer ir direto? Escolha um canal abaixo:</p>
                     </div>
 
                     <ul class="contact-checks">
                         <li>Projeto claro e com etapas</li>
-                        <li>Web, mobile e landing pages</li>
                         <li>Entrega em sprints</li>
                     </ul>
 
                     <div class="contact-actions">
-                        <a class="btn btn-primary contact-whats" href="https://wa.me/5500000000000" target="_blank"
-                            rel="noreferrer">
-                            Chamar no WhatsApp
-                            <span aria-hidden="true">→</span>
+                        <a class="btn btn-primary btn-whats"
+                            href="https://wa.me/5579996391981?text=Olá%20Btech!%20Vim%20pelo%20site%20e%20gostaria%20de%20falar%20sobre%20um%20projeto."
+                            target="_blank">
+                            Chamar no WhatsApp <span class="icon">→</span>
                         </a>
 
                         <div class="contact-links">
-                            <a class="contact-link" href="mailto:btech.inovacoes@gmail.com">
-                                <span class="contact-link__icon" aria-hidden="true">✉</span>
-                                btech.inovacoes@gmail.com
+                            <a href="mailto:..." class="contact-link-item">
+                                <span class="icon">✉</span> btech.inovacoes@gmail.com
                             </a>
-
-                            <a class="contact-link" href="#" target="_blank" rel="noreferrer">
-                                <span class="contact-link__icon" aria-hidden="true">in</span>
-                                /company/btech
+                            <a href="https://www.linkedin.com/company/btech-ltda" class="contact-link-item"
+                                target="_blank">
+                                <span class="icon">in</span> /company/btech
                             </a>
                         </div>
                     </div>
                 </aside>
-
-                <!-- Form -->
                 <div class="contact-form card">
                     <h3 class="contact-form__title">Fale sobre seu projeto</h3>
                     <p class="contact-form__sub">
                         Selecione o tipo e descreva o essencial: objetivo, prazo e referências.
                     </p>
-
-                    <!-- chips rápidos -->
                     <div class="quick-choices" role="group" aria-label="Tipos de projeto">
                         <button type="button" class="qchip" data-value="Landing page">Landing page</button>
                         <button type="button" class="qchip" data-value="Site institucional">Site</button>
@@ -515,8 +491,6 @@
             </div>
         </div>
     </section>
-
-    <!-- Footer -->
     <footer>
         <div class="container">
             <div class="footer-row">
